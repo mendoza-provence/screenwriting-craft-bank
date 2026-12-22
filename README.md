@@ -64,6 +64,10 @@ Built with my AI assistant, Mr. Shrimp, running on Claude.
 
 ## How to use it yourself
 
+**Try it in a browser first.** You can [run Screenwriting Craft Bank online](https://socialistic.ai/en/skill/screenwriting-craft-bank-3dfa04?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)
+without installing anything—name a show and what you noticed to start the
+thinking-partner session right away.
+
 **The skill on its own needs nothing.** For Claude Code, copy the whole folder
 to `~/.claude/skills/craft-bank/` so `SKILL.md` sits at the top and can find
 `templates/`. Or paste `SKILL.md` (and `templates/card-template.md`) into a
